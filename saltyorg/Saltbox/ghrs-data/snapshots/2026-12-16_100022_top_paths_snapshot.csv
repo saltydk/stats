@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/saltyorg/Saltbox,93,66
+/saltyorg/Saltbox/pulls,21,18
+/saltyorg/Saltbox/issues,20,14
+/saltyorg/Saltbox/tree/master/roles,12,5
+/saltyorg/Saltbox/actions,8,4
+/saltyorg/Saltbox/issues/127,3,3
+/saltyorg/Saltbox/blob/feat/role-metadata/schema/saltbox_role.v1.md,3,1
+/saltyorg/Saltbox/tree/d3e3b25e45ff4da5394b5a1b0161c842f66a8bdb/roles/jellyfin,3,1
+/saltyorg/Saltbox/tree/d3e3b25e45ff4da5394b5a1b0161c842f66a8bdb/roles/jellyfin/tasks,3,1
+/saltyorg/Saltbox/blob/26656a7d2d88e629f810db19103d22e9edc5b3e5/roles/traefik/defaults/main.yml,2,2
