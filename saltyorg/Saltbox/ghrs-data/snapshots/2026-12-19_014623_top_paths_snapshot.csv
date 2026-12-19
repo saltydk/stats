@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/saltyorg/Saltbox,92,66
+/saltyorg/Saltbox/pulls,15,11
+/saltyorg/Saltbox/issues,15,10
+/saltyorg/Saltbox/tree/master/roles,13,6
+/saltyorg/Saltbox/actions,9,4
+/saltyorg/Saltbox/commits/master,4,3
+/saltyorg/Saltbox/blob/feat/role-metadata/schema/saltbox_role.v1.md,4,1
+/saltyorg/Saltbox/actions/workflows/saltbox.yml,2,2
+/saltyorg/Saltbox/blob/26656a7d2d88e629f810db19103d22e9edc5b3e5/roles/traefik/defaults/main.yml,2,2
+/saltyorg/Saltbox/commit/26656a7d2d88e629f810db19103d22e9edc5b3e5,2,2
