@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/saltyorg/Saltbox,85,68
+/saltyorg/Saltbox/issues,12,10
+/saltyorg/Saltbox/commits/master,11,5
+/saltyorg/Saltbox/pulls,10,5
+/saltyorg/Saltbox/actions,10,4
+/saltyorg/Saltbox/actions/runs/51278398848,8,1
+/saltyorg/Saltbox/tree/master/roles,5,3
+/saltyorg/Saltbox/blob/2e7c7a0e0363127e332ef7a5592e09b96cc48629/roles/traefik/defaults/main.yml,4,2
+/saltyorg/Saltbox/tree/master/roles/whisparr/defaults,4,2
+/saltyorg/saltbox/commits,3,3
